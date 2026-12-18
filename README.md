@@ -4,12 +4,12 @@ I build tools that make developers' lives easier: IDE extensions, language serve
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/owenrumney/owenrumney/output/terminal-dark.svg">
-  <img alt="Top repositories, what I'm working on, this week's commits and PRs, latest releases and latest blog post" src="https://raw.githubusercontent.com/owenrumney/owenrumney/output/terminal-light.svg" width="100%">
+  <img alt="Top repositories, what I'm working on, this week's commits and PRs, latest releases and latest blog post" src="https://raw.githubusercontent.com/owenrumney/owenrumney/output/terminal-light.svg" width="60%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/owenrumney/owenrumney/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/owenrumney/owenrumney/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/owenrumney/owenrumney/output/github-contribution-grid-snake-dark.svg"  width="60%">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/owenrumney/owenrumney/output/github-contribution-grid-snake.svg" width="60%">
 </picture>
 
 **Go · Python · TypeScript · AWS · Kubernetes · Terraform · GitHub Actions**
