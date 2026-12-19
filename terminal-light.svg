@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="610" viewBox="0 0 840 610">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;white-space:pre}
+.fg{fill:#1f2328}.dim{fill:#656d76}.prompt{fill:#1a7f37;font-weight:bold}.accent{fill:#0969da}.tag{fill:#8250df}.title{fill:#656d76;font-size:12px}
+.l{animation:in .2s ease-out backwards}
+.cursor{fill:#1f2328;animation:blink 1s step-end infinite}
+@keyframes in{from{opacity:0}}@keyframes blink{50%{opacity:0}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="609" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M0.5 36V8.5a8 8 0 0 1 8-8h823a8 8 0 0 1 8 8V36z" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/><circle cx="40" cy="18" r="6" fill="#febc2e"/><circle cx="60" cy="18" r="6" fill="#28c840"/>
+<text x="420" y="22" text-anchor="middle" class="title">owen@github: ~</text>
+<g class="l" style="animation-delay:0s"><text x="24" y="60" class="prompt">~ $</text><text x="56" y="60" class="fg">owen --top</text></g>
+<g class="l" style="animation-delay:0.15s"><text x="40" y="84" class="accent">aquasecurity/tfsec</text><text x="240" y="84" class="tag">★ 7k</text><text x="320" y="84" class="dim">Terraform scanner I co-created, now inside Trivy</text></g>
+<g class="l" style="animation-delay:0.3s"><text x="40" y="108" class="accent">lazytrivy</text><text x="240" y="108" class="tag">★ 330</text><text x="320" y="108" class="dim">A terminal UI for Trivy: scan images, filesystems and K…</text></g>
+<g class="l" style="animation-delay:0.44999999999999996s"><text x="40" y="132" class="accent">squealer</text><text x="240" y="132" class="tag">★ 240</text><text x="320" y="132" class="dim">Telling tales on you for leaking secrets!</text></g>
+<g class="l" style="animation-delay:0.6s"><text x="40" y="156" class="accent">go-lsp</text><text x="240" y="156" class="tag">★ 201</text><text x="320" y="156" class="dim">Write Language Servers that comply with 3.17 of the LSP…</text></g>
+<g class="l" style="animation-delay:0.75s"><text x="40" y="180" class="accent">go-sarif</text><text x="240" y="180" class="tag">★ 85</text><text x="320" y="180" class="dim">Go library for SARIF - Static Analysis Results Intercha…</text></g>
+<g class="l" style="animation-delay:0.8999999999999999s"><text x="24" y="214" class="prompt">~ $</text><text x="56" y="214" class="fg">owen --now</text></g>
+<g class="l" style="animation-delay:1.05s"><text x="40" y="238" class="accent">owenrumney/owenrumney.github.…</text><text x="320" y="238" class="tag">2 commits</text><text x="424" y="238" class="fg">feat: add new post</text><text x="816" y="238" class="dim" text-anchor="end">18 Dec</text></g>
+<g class="l" style="animation-delay:1.2s"><text x="40" y="262" class="accent">infracost/dram</text><text x="320" y="262" class="tag">17 commits</text><text x="424" y="262" class="fg">Remove sample data note from README …</text><text x="816" y="262" class="dim" text-anchor="end">18 Dec</text></g>
+<g class="l" style="animation-delay:1.3499999999999999s"><text x="40" y="286" class="accent">infracost/jetbrains-infracost</text><text x="320" y="286" class="tag">1 commit</text><text x="424" y="286" class="fg">Update pluginVersion to 2.0.8 (#37)</text><text x="816" y="286" class="dim" text-anchor="end">15 Dec</text></g>
+<g class="l" style="animation-delay:1.5s"><text x="24" y="320" class="prompt">~ $</text><text x="56" y="320" class="fg">owen --this-week</text></g>
+<g class="l" style="animation-delay:1.65s"><text x="40" y="344" class="fg"><tspan class="tag">157</tspan><tspan class="fg"> contributions · </tspan><tspan class="tag">43</tspan><tspan class="fg"> commits · </tspan><tspan class="tag">17</tspan><tspan class="fg"> PRs · </tspan><tspan class="tag">84</tspan><tspan class="fg"> private</tspan></text></g>
+<g class="l" style="animation-delay:1.7999999999999998s"><text x="24" y="378" class="prompt">~ $</text><text x="56" y="378" class="fg">owen --shipped</text></g>
+<g class="l" style="animation-delay:1.95s"><text x="40" y="402" class="accent">make-ls</text><text x="240" y="402" class="tag">v0.1.27</text><text x="816" y="402" class="dim" text-anchor="end">2 Dec</text></g>
+<g class="l" style="animation-delay:2.1s"><text x="40" y="426" class="accent">branch</text><text x="240" y="426" class="tag">v0.0.7</text><text x="816" y="426" class="dim" text-anchor="end">21 Oct</text></g>
+<g class="l" style="animation-delay:2.25s"><text x="40" y="450" class="accent">mdview</text><text x="240" y="450" class="tag">v0.3.1</text><text x="816" y="450" class="dim" text-anchor="end">21 Oct</text></g>
+<g class="l" style="animation-delay:2.4s"><text x="40" y="474" class="accent">trivy-ls</text><text x="240" y="474" class="tag">v0.1.4</text><text x="816" y="474" class="dim" text-anchor="end">21 Oct</text></g>
+<g class="l" style="animation-delay:2.55s"><text x="40" y="498" class="accent">lazytrivy</text><text x="240" y="498" class="tag">v1.4.2</text><text x="816" y="498" class="dim" text-anchor="end">21 Oct</text></g>
+<g class="l" style="animation-delay:2.6999999999999997s"><text x="24" y="532" class="prompt">~ $</text><text x="56" y="532" class="fg">owen --blog</text></g>
+<g class="l" style="animation-delay:2.85s"><text x="40" y="556" class="fg">Write a Language Server, Not an Extension</text><text x="816" y="556" class="dim" text-anchor="end">18 Dec</text></g>
+<g class="l" style="animation-delay:3s"><text x="24" y="590" class="prompt">~ $</text><text x="56" y="590" class="cursor">█</text></g>
+</svg>
